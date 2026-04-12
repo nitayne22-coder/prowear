@@ -3,7 +3,6 @@
   "buildCommand": "next build",
   "outputDirectory": ".next",
   "installCommand": "npm install",
-  "regions": ["tel1"],
   "headers": [
     {
       "source": "/(.*)",
